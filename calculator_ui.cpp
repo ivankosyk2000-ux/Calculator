@@ -18,7 +18,7 @@ bool CalculatorUI::Parse(std::istream& input) {
     if (!ReadNumber(input, value)) {
         return false;
     }
-    calc_.Set(value);
+    calc_.Set(value); 
 
     std::string cmd;
     Number operand;

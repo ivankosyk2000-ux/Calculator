@@ -14,7 +14,7 @@ Command parsecommand(const std::string& cmd) {
     if (cmd == "l") return Command::load;
     if (cmd == "n") return Command::neg;
     if (cmd == "q") return Command::quit;
-    return Command::unknown;
+    return Command::unknown; 
 }
 void Calculator::Set(Number n) {
     number = n;

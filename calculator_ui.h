@@ -14,5 +14,5 @@ private:
 
     Calculator& calc_;
     std::ostream& out_;
-    std::ostream& err_;
+    std::ostream& err_; 
 };

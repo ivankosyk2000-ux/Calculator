@@ -15,7 +15,7 @@ enum class Command {
     save,
     load,
     neg,
-    quit,
+    quit, 
     unknown
 };
 

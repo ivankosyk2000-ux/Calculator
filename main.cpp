@@ -8,7 +8,7 @@
 void Test() {
     {
         std::istringstream input{ "15 q" };
-        std::ostringstream output;
+        std::ostringstream output; 
         std::ostringstream errors;
 
         Calculator calc;
